@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guion de Exposición: Caso Clínico IDCG</title>
+    <!-- Font Awesome para los iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts para una tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a192f;
+            --bg-light: #112240;
+            --text-primary: #ccd6f6;
+            --text-secondary: #8892b0;
+            --accent-color: #00f2fe;
+            --danger-color: #e74c3c;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--bg-dark);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        .navigation {
+            width: 250px;
+            background-color: var(--bg-light);
+            height: 100vh;
+            position: fixed;
+            padding: 30px 0;
+            border-right: 1px solid #233554;
+            box-sizing: border-box;
+        }
+
+        .navigation h2 {
+            color: white;
+            text-align: center;
+            font-size: 1.5rem;
+            margin: 0 20px 30px 20px;
+            padding-bottom: 20px;
+            border-bottom: 2px solid var(--accent-color);
+        }
+
+        .navigation ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .navigation li a {
+            display: block;
+            padding: 15px 30px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .navigation li a:hover, .navigation li a.active {
+            background-color: rgba(0, 242, 254, 0.1);
+            color: var(--accent-color);
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .main-content {
+            margin-left: 250px;
+            width: calc(100% - 250px);
+            padding: 40px 60px;
+            box-sizing: border-box;
+            height: 100vh;
+            overflow-y: auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: white;
+            margin: 0;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: var(--accent-color);
+        }
+
+        .question-block {
+            background-color: var(--bg-light);
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 40px;
+            border: 1px solid #233554;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.6s ease-out forwards;
+        }
+
+        .question-title {
+            font-size: 1.8rem;
+            font-weight: 500;
+            color: white;
+            margin: 0 0 20px 0;
+        }
+
+        .question-text {
+            background-color: var(--bg-dark);
+            border-left: 4px solid var(--accent-color);
+            padding: 15px 20px;
+            margin-bottom: 25px;
+            font-style: italic;
+            color: var(--text-secondary);
+        }
+
+        .script-content h3 {
+            font-size: 1.4rem;
+            color: var(--accent-color);
+            margin-top: 25px;
+            margin-bottom: 15px;
+        }
+
+        .script-content p {
+            font-size: 1.1rem;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .highlight {
+            color: var(--accent-color);
+            font-weight: 500;
+        }
+        
+        .danger-highlight {
+            color: var(--danger-color);
+            font-weight: 500;
+        }
+
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .week-separator {
+            text-align: center;
+            margin: 80px 0 60px 0;
+            padding: 25px 0;
+            border-top: 2px solid var(--accent-color);
+            border-bottom: 2px solid var(--accent-color);
+            background: linear-gradient(90deg, rgba(0, 242, 254, 0.0), rgba(0, 242, 254, 0.1), rgba(0, 242, 254, 0.0));
+        }
+
+        .week-separator h2 {
+            font-size: 2.5rem;
+            color: white;
+            font-weight: 700;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+
+   <nav class="navigation">
+        <h2>Índice del Caso</h2>
+        <ul>
+            <li><a href="#pregunta1">Pregunta 1 (IDCG)</a></li>
+            <li><a href="#pregunta2">Pregunta 2 (IDCG)</a></li>
+            <li><a href="#pregunta3">Pregunta 3 (IDCG)</a></li>
+            <li><a href="#pregunta4">Pregunta 4 (IDCG)</a></li>
+            <li><a href="#pregunta5">Pregunta 5 (IDCG)</a></li>
+            <li><a href="#pregunta6">Pregunta 1 (Sem. 10)</a></li>
+            <li><a href="#pregunta7">Pregunta 2 (Sem. 10)</a></li>
+            <li><a href="#pregunta8">Pregunta 3 (Sem. 10)</a></li>
+            <li><a href="#pregunta9">Pregunta 4 (Sem. 10)</a></li>
+            <li><a href="#pregunta10">Pregunta 5 (Sem. 10)</a></li>
+            <!-- Aquí se añadirán los enlaces a futuras preguntas -->
+        </ul>
+    </nav>
+
+    <main class="main-content">
+        <header class="header">
+            <h1>Guion de Exposición: Caso Clínico</h1>
+            <p>Inmunodeficiencia Combinada Grave (IDCG)</p>
+        </header>
+
+        <!-- PREGUNTA 1 -->
+        <section id="pregunta1" class="question-block">
+            <h2 class="question-title">Pregunta 1</h2>
+            <div class="question-text">
+                ¿Qué función cumple la interacción CD40–CD40L entre un LT CD4+ y un linfocito B activado? ¿Qué mecanismos moleculares permiten el cambio de isotipo en los linfocitos B?
+            </div>
+            <div class="script-content">
+                <p>Buenas tardes. Para entender la devastadora vulnerabilidad de este lactante con Inmunodeficiencia Combinada Grave, no podemos solo mirar los síntomas; debemos sumergirnos en la conversación molecular que nunca pudo ocurrir entre sus células inmunes. La pregunta que nos ocupa se centra en el corazón de esa conversación fallida: la interacción <span class="highlight">CD40-CD40L</span> y el <span class="highlight">cambio de isotipo</span>.</p>
+                
+                <h3>Función de la Interacción CD40-CD40L</h3>
+                <p>Imaginen un encuentro crucial entre dos células de élite: un Linfocito T CD4+, el 'general' del sistema inmune, y un Linfocito B, el 'fabricante de armas'. El Linfocito B ya ha reconocido a un invasor, pero para desatar todo su potencial, necesita una autorización explícita del general.</p>
+                <p>Esta autorización no es una señal a distancia; es un contacto físico directo, un <span class="highlight">"apretón de manos" molecular</span>. El Linfocito T activado expresa en su superficie el <span class="highlight">CD40 Ligando (CD40L)</span>, y el Linfocito B tiene su receptor, el <span class="highlight">CD40</span>. Cuando este apretón de manos ocurre, la señal que se transmite es la <span class="highlight">luz verde definitiva</span>, que autoriza al Linfocito B a proliferar masivamente, formar Centros Germinales y, lo más importante, iniciar los procesos de maduración como el cambio de isotipo.</p>
+                <p>En nuestro paciente, con una deficiencia severa de Linfocitos T CD4+, este 'general' está ausente. Por lo tanto, el apretón de manos molecular <span class="danger-highlight">nunca sucede</span>. Sus Linfocitos B, aunque presentes, nunca reciben la autorización para madurar.</p>
+
+                <h3>Mecanismos Moleculares del Cambio de Isotipo</h3>
+                <p>El cambio de isotipo es una hazaña de <span class="highlight">re-ingeniería genética</span>. Un Linfocito B comienza produciendo IgM, pero necesita armas especializadas como la <span class="highlight">IgG</span> para la sangre y la <span class="highlight">IgA</span> para las mucosas. Este cambio requiere dos señales del Linfocito T: el apretón de manos <span class="highlight">CD40-CD40L</span> como señal de "INICIAR", y las <span class="highlight">citoquinas</span> como los "planos" que indican a qué isotipo cambiar.</p>
+                <p>Una vez dadas las órdenes, la enzima estrella, <span class="highlight">AID (Deaminasa de Citidina)</span>, actúa como unas 'tijeras moleculares'. Crea roturas de doble cadena en el ADN, permitiendo que la maquinaria de reparación una la región variable del anticuerpo con un nuevo gen de región constante (como el de IgG), eliminando permanentemente el gen de IgM.</p>
+                
+                <h3>Conclusión Clínica del Paciente</h3>
+                <p>La tragedia de su caso es una cascada de fallos moleculares: no hay Linfocitos T CD4+ funcionales, por lo tanto, no hay CD40L. Sin esa señal, la enzima AID nunca se activa. Como resultado, sus Linfocitos B quedan atrapados produciendo solo IgM, mientras que sus niveles de <span class="danger-highlight">IgG e IgA son indetectables</span>. Esta falla molecular es la razón directa por la que su cuerpo no pudo combatir la bronconeumonía bacteriana, lo que lo llevó a la sepsis y a su trágico desenlace.</p>
+            </div>
+        </section>
+
+        <!-- PREGUNTA 2 -->
+        <section id="pregunta2" class="question-block">
+            <h2 class="question-title">Pregunta 2</h2>
+            <div class="question-text">
+                ¿Qué relevancia tiene la ausencia de huella de BCG en el contexto inmunológico del paciente?
+            </div>
+            <div class="script-content">
+                <p>Continuando con nuestro análisis, nos encontramos con un signo físico crucial que se menciona en el caso: la <span class="danger-highlight">ausencia de la huella de la vacuna BCG</span>. Este no es un hallazgo menor; es una señal de alarma que corrobora, de manera visible, la existencia de una inmunodeficiencia celular grave.</p>
+
+                <h3>La Respuesta Normal a la BCG</h3>
+                <p>Normalmente, la vacuna BCG, que contiene bacterias vivas atenuadas, desencadena una respuesta de <span class="highlight">inmunidad mediada por células</span>. Los macrófagos presentan los antígenos a los Linfocitos T CD4+, los cuales se diferencian en células <span class="highlight">Th1</span>. Estas células Th1 producen la citoquina clave: el <span class="highlight">Interferón-gamma (IFN-γ)</span>. El IFN-γ "superactiva" a los macrófagos para que destruyan la bacteria, formando una batalla localizada llamada <span class="highlight">granuloma</span>. La curación de este granuloma es lo que deja la cicatriz característica. Por lo tanto, la cicatriz es la <span class="highlight">evidencia física de una respuesta Th1 exitosa</span>.</p>
+
+                <h3>La Falla Inmunológica en el Paciente</h3>
+                <p>En nuestro paciente, la ausencia de esta cicatriz nos dice que toda esa cascada inmunológica ha fallado. Debido a su deficiencia de Linfocitos T CD4+, es incapaz de montar una respuesta Th1 y, por lo tanto, no puede producir Interferón-gamma. Sin esta citoquina, sus macrófagos nunca se activan adecuadamente, no se forma un granuloma efectivo y, en consecuencia, <span class="danger-highlight">no hay cicatriz</span>.</p>
+                
+                <h3>Relevancia Clínica y Peligro</h3>
+                <p>La ausencia de la huella de BCG es, por tanto, un signo clínico de incalculable valor. Confirma que el eje inmune <span class="highlight">Th1/IFN-γ está roto</span>. Además, resalta un peligro mortal: al no poder controlar la bacteria atenuada, el paciente está en riesgo de una infección diseminada por la propia vacuna, conocida como <span class="danger-highlight">BCGosis</span>. Esto subraya la regla fundamental de que las vacunas vivas están absolutamente contraindicadas en pacientes con este tipo de inmunodeficiencia.</p>
+            </div>
+        </section>
+
+        <!-- AQUÍ SE AÑADIRÁN LAS FUTURAS PREGUNTAS -->
+<!-- PREGUNTA 3 -->
+        <section id="pregunta3" class="question-block">
+            <h2 class="question-title">Pregunta 3</h2>
+            <div class="question-text">
+                ¿Qué infecciones son más frecuentes en un paciente con IDCG y por qué? ¿Qué significa la maduración de la afinidad y por qué es importante en infecciones virales?
+            </div>
+            <div class="script-content">
+                <p>La Inmunodeficiencia Combinada Grave es devastadora porque anula las dos ramas de la inmunidad adaptativa. Esto deja al paciente vulnerable a un espectro increíblemente amplio de patógenos, especialmente los oportunistas que un sistema inmune sano mantendría a raya sin problemas.</p>
+                
+                <h3>Infecciones Frecuentes y su Causa</h3>
+                <p>Podemos clasificar las infecciones según la rama de la inmunidad que ha fallado:</p>
+                <ul>
+                    <li><strong>Por Falla de la Inmunidad Celular (Defecto de Linfocitos T):</strong> Esta es la defensa contra patógenos que viven <span class="highlight">dentro</span> de nuestras células. Su fallo explica la susceptibilidad a:
+                        <ul>
+                            <li><strong>Virus:</strong> Como el <span class="danger-highlight">Citomegalovirus (CMV) y el Epstein-Barr (EBV)</span> encontrados en el paciente. Sin Linfocitos T CD8+ funcionales para destruir las células infectadas, estas se convierten en fábricas de virus incontroladas.</li>
+                            <li><strong>Hongos:</strong> Como <span class="danger-highlight"><em>Pneumocystis jirovecii</em></span> y <span class="danger-highlight"><em>Candida albicans</em></span>, también presentes en el caso. La defensa contra ellos depende de una respuesta Th1 y Th17 que orquesta a los fagocitos, una función que está completamente ausente.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Por Falla de la Inmunidad Humoral (Defecto Funcional de Linfocitos B):</strong> Esta es la defensa contra patógenos <span class="highlight">extracelulares</span>. Su fallo explica la susceptibilidad a:
+                        <ul>
+                            <li><strong>Bacterias Extracelulares:</strong> La incapacidad de producir <span class="danger-highlight">IgG</span> (la principal opsonina) e <span class="danger-highlight">IgA</span> (la protectora de mucosas) deja al paciente indefenso ante bacterias encapsuladas, explicando la <span class="danger-highlight">bronconeumonía y la sepsis</span> que sufrió.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3>Maduración de la Afinidad y su Rol Antiviral</h3>
+                <p>La <span class="highlight">maduración de la afinidad</span> es el proceso de "entrenamiento de élite" para los anticuerpos. Ocurre en los Centros Germinales y su objetivo es aumentar la <span class="highlight">fuerza de unión</span> del anticuerpo a su antígeno. Esto se logra mediante dos pasos:
+                    <br>1. <strong>Hipermutación Somática:</strong> La enzima AID introduce mutaciones al azar en los genes del anticuerpo.
+                    <br>2. <strong>Selección Clonal:</strong> Solo los Linfocitos B que, por azar, producen anticuerpos de mayor afinidad, sobreviven y se expanden.
+                </p>
+                <p><strong>¿Por qué es crucial contra los virus?</strong> Porque la principal arma de los anticuerpos contra los virus es la <span class="highlight">NEUTRALIZACIÓN</span>. Un anticuerpo de <span class="highlight">alta afinidad</span> se une al virus de forma tan fuerte y estable que le <span class="highlight">bloquea físicamente</span> la capacidad de unirse a nuestras células e infectarlas. Los anticuerpos de baja afinidad, en cambio, se sueltan fácilmente, dejando al virus libre para atacar.</p>
+                <p>En nuestro paciente, sin la ayuda de los Linfocitos T CD4+, no hay Centros Germinales funcionales, y por lo tanto, <span class="danger-highlight">no hay maduración de la afinidad</span>. Los pocos anticuerpos que pudiera producir serían de baja afinidad, completamente ineficaces para neutralizar los virus que invadían su cuerpo.</p>
+            </div>
+        </section>
+        <!-- PREGUNTA 4 -->
+        <section id="pregunta4" class="question-block">
+            <h2 class="question-title">Pregunta 4</h2>
+            <div class="question-text">
+                ¿Qué papel desempeñan los linfocitos T foliculares (TFH) en el desarrollo de anticuerpos de alta afinidad? ¿Qué consecuencias clínicas tiene la ausencia de centros germinales funcionales en estos pacientes?
+            </div>
+            <div class="script-content">
+                <p>Para entender la falla humoral a un nivel aún más profundo, debemos enfocarnos en la estructura donde se forja la inmunidad de élite: el <span class="highlight">Centro Germinal</span>, y en su director de orquesta: el <span class="highlight">Linfocito T Folicular o TFH</span>.</p>
+                
+                <div class="content-grid">
+                    <div class="column">
+                        <h3><i class="fas fa-user-graduate"></i>El Rol del Linfocito TFH</h3>
+                        <p>Los Linfocitos TFH son una subpoblación de élite de los Linfocitos T CD4+, especializados en dirigir la respuesta del Centro Germinal. Actúan como los <span class="highlight">"inspectores de control de calidad"</span> de la respuesta humoral.</p>
+                        <ul>
+                            <li><strong>Inician y Mantienen</strong> la estructura del Centro Germinal.</li>
+                            <li><strong>Dirigen el Cambio de Isotipo</strong> a través de citoquinas clave como la <span class="highlight">IL-21</span>.</li>
+                            <li><strong>Supervisan la Selección Clonal:</strong> Este es su papel más importante. Tras la hipermutación somática, los Linfocitos B deben ser "probados". Solo aquellos que han mutado para producir anticuerpos de <span class="highlight">mayor afinidad</span> pueden competir exitosamente por la ayuda de los TFH. Los clones de baja afinidad no reciben señales de supervivencia y mueren.</li>
+                        </ul>
+                        <p>Este proceso de <span class="highlight">selección darwiniana</span> asegura que solo los Linfocitos B más potentes se gradúen.</p>
+                    </div>
+
+                    <div class="column">
+                        <h3><i class="fas fa-biohazard"></i>Consecuencias de su Ausencia</h3>
+                        <p>En un paciente con IDCG, la falta de Linfocitos T CD4+ significa que <span class="danger-highlight">no se pueden generar TFH</span>. Sin estos directores, los Centros Germinales no se forman o no son funcionales. Las consecuencias son catastróficas:</p>
+                        <ul>
+                            <li><strong>Falla en la Calidad de Anticuerpos:</strong> No hay maduración de la afinidad ni cambio de isotipo. La respuesta se limita a <span class="danger-highlight">IgM de baja afinidad</span>, lo que explica los niveles <span class="danger-highlight">indetectables de IgG e IgA</span> en el paciente.</li>
+                            <li><strong>Vulnerabilidad Universal:</strong> La falta de IgG opsonizante y de IgA de mucosas lo deja indefenso ante <span class="danger-highlight">bacterias, virus y hongos</span>.</li>
+                            <li><strong>Ausencia Total de Memoria Humoral:</strong> Los Centros Germinales son la cuna de los <span class="danger-highlight">Linfocitos B de memoria</span>. Sin ellos, el paciente no puede generar memoria inmunológica, lo que hace que las <span class="danger-highlight">vacunas sean completamente ineficaces</span>.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- PREGUNTA 5 -->
+        <section id="pregunta5" class="question-block">
+            <h2 class="question-title">Pregunta 5</h2>
+            <div class="question-text">
+                ¿Qué tipo de terapia inmunológica estaría indicada en un paciente con IDCG? ¿Y cuál es su fundamento?
+            </div>
+            <div class="script-content">
+                <p>El diagnóstico de IDCG es una emergencia inmunológica que exige una intervención inmediata y definitiva. La estrategia terapéutica se divide en la solución curativa y las medidas de soporte vitales para llegar a ella.</p>
+                
+                <h3><i class="fas fa-hospital" style="color: #2ecc71;"></i>Terapia Curativa Definitiva: Trasplante de Células Progenitoras Hematopoyéticas (TCPH)</h3>
+                <p>Esta es la <span class="highlight">única opción curativa</span> para la mayoría de las formas de IDCG, también conocida como trasplante de médula ósea.</p>
+                <ul>
+                    <li><strong>Fundamento Molecular:</strong> La IDCG es una enfermedad de raíz, causada por un defecto genético en las <span class="highlight">células madre de la médula ósea</span> que impide la creación de linfocitos funcionales. El TCPH no repara este sistema, sino que lo <span class="highlight">reemplaza por completo</span>.</li>
+                    <li><strong>El Proceso:</strong> Se infunden células madre sanas de un donante compatible. Estas células migran a la médula ósea del paciente, anidan y comienzan a generar un sistema inmune completamente nuevo y funcional. Este proceso, llamado <span class="highlight">reconstitución inmunológica</span>, cura la enfermedad de base.</li>
+                </ul>
+
+                <h3><i class="fas fa-life-ring" style="color: #3498db;"></i>Terapias de Soporte (Puente al Trasplante)</h3>
+                <p>Mientras se prepara el trasplante, el paciente es extremadamente vulnerable. Estas terapias son cruciales para mantenerlo con vida:</p>
+                <ul>
+                    <li><strong>Terapia de Reemplazo con Inmunoglobulina Intravenosa (IVIG):</strong>
+                        <ul>
+                            <li><strong>Fundamento:</strong> Proporciona <span class="highlight">inmunidad pasiva</span>. Se administran anticuerpos <span class="highlight">IgG</span> preformados de donantes sanos para compensar la falta de producción propia. Esto ofrece una protección temporal pero vital contra bacterias extracelulares y sepsis.</li>
+                        </ul>
+                    </li>
+                    <li><strong>Profilaxis Antimicrobiana Agresiva:</strong>
+                        <ul>
+                            <li><strong>Fundamento:</strong> Dado que el paciente carece de defensas, se administran de forma preventiva antibióticos, antifúngicos y antivirales para evitar las infecciones oportunistas mortales, como la neumonía por <span class="highlight"><em>Pneumocystis jirovecii</em></span>.</li>
+                        </ul>
+                    </li>
+                </ul>
+
+                <h3><i class="fas fa-dna" style="color: #9b59b6;"></i>Terapia Avanzada: Terapia Génica</h3>
+                <p>Para ciertos tipos de IDCG con un defecto genético conocido, la terapia génica es una alternativa curativa de vanguardia.</p>
+                <ul>
+                    <li><strong>Fundamento:</strong> Se extraen las propias células madre del paciente, se <span class="highlight">corrige el gen defectuoso</span> en el laboratorio usando un vector viral, y luego se reinfunden las células ya corregidas. La gran ventaja es que <span class="danger-highlight">elimina el riesgo de rechazo</span> y la necesidad de buscar un donante compatible.</li>
+                </ul>
+            </div>
+        </section>
+        <!-- ================================================== -->
+        <!-- ============== SEPARADOR DE SEMANA =============== -->
+        <!-- ================================================== -->
+        <div class="week-separator">
+            <h2><i class="fas fa-calendar-alt"></i>Semana 10: Inmunidad Innata</h2>
+        </div>
+        <!-- PREGUNTA 1 - SEMANA 10 -->
+        <section id="pregunta6" class="question-block">
+            <h2 class="question-title">Pregunta 1 (Semana 10)</h2>
+            <div class="question-text">
+                ¿Qué receptores del sistema inmune innato participan en el reconocimiento inicial de S. pneumoniae? Explique el papel de los neutrófilos y macrófagos. ¿Qué deficiencias inmunitarias predisponen a su disfunción?
+            </div>
+            <div class="script-content">
+                <p>Este caso de otitis media por <span class="highlight"><em>Streptococcus pneumoniae</em></span> nos permite analizar la primera línea de defensa de nuestro cuerpo: la respuesta inmune innata frente a una bacteria extracelular clásica.</p>
+                
+                <h3>Reconocimiento Inicial: Receptores PRR</h3>
+                <p>El sistema innato reconoce patrones moleculares (PAMPs) en la bacteria a través de sus receptores de reconocimiento de patrones (PRRs):</p>
+                <ul>
+                    <li><strong>Peptidoglicano y Ácido Lipoteicoico:</strong> Componentes de la pared celular Gram-positiva, reconocidos por el <span class="highlight">Toll-like Receptor 2 (TLR2)</span> en la superficie de macrófagos y células epiteliales.</li>
+                    <li><strong>Neumolisina:</strong> Una toxina liberada por la bacteria que es detectada indirectamente por el <span class="highlight">Inflamasoma NLRP3</span> intracelular, desencadenando una potente inflamación.</li>
+                    <li><strong>ADN Bacteriano:</strong> Si la bacteria es degradada, su ADN es reconocido por el <span class="highlight">Toll-like Receptor 9 (TLR9)</span> dentro de los endosomas.</li>
+                </ul>
+
+                <h3>Control Temprano: El Papel de los Fagocitos</h3>
+                <p>Los macrófagos y neutrófilos son los protagonistas en esta batalla inicial:</p>
+                <ul>
+                    <li><strong>Macrófagos (Los Centinelas):</strong> Son los primeros en actuar. Reconocen la bacteria, la fagocitan y, crucialmente, liberan citoquinas y quimiocinas (como <span class="highlight">CXCL8</span>) para sonar la alarma y reclutar a las tropas de choque.</li>
+                    <li><strong>Neutrófilos (Las Tropas de Choque):</strong> Atraídos masivamente al sitio, son los fagocitos más eficientes en la fase aguda. Utilizan un arsenal letal para destruir las bacterias: el <span class="highlight">estallido respiratorio</span> (producción de ROS), gránulos enzimáticos y las trampas extracelulares (NETs). La acumulación de neutrófilos muertos forma el <span class="highlight">pus</span> observado en el paciente.</li>
+                </ul>
+
+                <h3>Disfunción y Deficiencias Inmunitarias</h3>
+                <p>La lucha contra una bacteria encapsulada como *S. pneumoniae* depende críticamente de la fagocitosis y la opsonización. Las deficiencias en estas áreas son catastróficas:</p>
+                <ul>
+                    <li><strong>Defectos en la Función Fagocítica:</strong> Como la <span class="danger-highlight">Enfermedad Granulomatosa Crónica (EGC)</span>, donde falla el estallido respiratorio, o la <span class="danger-highlight">Deficiencia de Adhesión Leucocitaria (LAD)</span>, donde los neutrófilos no pueden llegar a la infección.</li>
+                    <li><strong>Defectos en la Opsonización:</strong> Es el problema más común. Incluye deficiencias del <span class="danger-highlight">Complemento (especialmente C3)</span> y deficiencias de <span class="danger-highlight">Anticuerpos (como la IgG)</span>, que son necesarios para "marcar" la cápsula de la bacteria y permitir que los fagocitos la destruyan.</li>
+                </ul>
+            </div>
+        </section>
+        <!-- PREGUNTA 2 - SEMANA 10 -->
+        <section id="pregunta7" class="question-block">
+            <h2 class="question-title">Pregunta 2 (Semana 10)</h2>
+            <div class="question-text">
+                ¿Cómo se activa el complemento frente a bacterias encapsuladas como S. pneumoniae y cuál es su importancia en este caso clínico? Analice el papel de la opsonización en la eliminación de S. pneumoniae y qué componentes inmunitarios la median.
+            </div>
+            <div class="script-content">
+                <p>Para derrotar a un enemigo blindado como el <span class="highlight"><em>S. pneumoniae</em></span>, el sistema inmune despliega su arma más eficaz contra las defensas de superficie: el sistema del complemento y el proceso de opsonización.</p>
+                
+                <div class="content-grid">
+                    <div class="column">
+                        <h3><i class="fas fa-project-diagram"></i>Activación e Importancia del Complemento</h3>
+                        <p>El complemento puede activarse por tres vías contra esta bacteria:</p>
+                        <ul>
+                            <li><strong>Vía de las Lectinas:</strong> La primera en actuar, reconociendo carbohidratos en la superficie bacteriana.</li>
+                            <li><strong>Vía Alternativa:</strong> Actúa como un <span class="highlight">bucle de amplificación masiva</span>, depositando cientos de moléculas de C3b.</li>
+                            <li><strong>Vía Clásica:</strong> Se activa potentemente por anticuerpos (IgG, IgM) unidos a la bacteria, siendo clave en la memoria inmune.</li>
+                        </ul>
+                        <p>Su importancia es crítica, ya que genera los fragmentos <span class="highlight">C3a y C5a</span>, que reclutan neutrófilos (causando el pus), y sobre todo, el fragmento <span class="highlight">C3b</span>, la opsonina clave.</p>
+                    </div>
+
+                    <div class="column">
+                        <h3><i class="fas fa-bullseye"></i>El Papel Central de la Opsonización</h3>
+                        <p>La opsonización es el proceso de "marcar" un patógeno para facilitar su fagocitosis. Es absolutamente esencial contra *S. pneumoniae* debido a su <span class="danger-highlight">cápsula de polisacáridos</span>.</p>
+                        <ul>
+                            <li><strong>La Cápsula:</strong> Es un escudo "resbaladizo" y antifagocítico que impide que los fagocitos puedan agarrar y engullir a la bacteria.</li>
+                            <li><strong>La Solución:</strong> La opsonización recubre esta cápsula con moléculas (opsoninas) que los fagocitos sí pueden reconocer y unir firmemente.</li>
+                        </ul>
+                        <p>Los dos mediadores (opsoninas) principales son:</p>
+                        <ul>
+                            <li><strong>C3b (Inmunidad Innata):</strong> Miles de moléculas de C3b se unen a la cápsula y son reconocidas por los <span class="highlight">Receptores del Complemento (CR1)</span> de los fagocitos.</li>
+                            <li><strong>IgG (Inmunidad Adaptativa):</strong> Los anticuerpos IgG específicos recubren la cápsula y son reconocidos por los <span class="highlight">Receptores Fc (FcγR)</span> de los fagocitos.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- PREGUNTA 3 - SEMANA 10 -->
+        <section id="pregunta8" class="question-block">
+            <h2 class="question-title">Pregunta 3 (Semana 10)</h2>
+            <div class="question-text">
+                Explique cómo la cápsula polisacárida de S. pneumoniae interfiere con la respuesta inmune innata. ¿Qué mecanismos utiliza esta bacteria para escapar del complemento y evitar la opsonización efectiva?
+            </div>
+            <div class="script-content">
+                <p><em>S. pneumoniae</em> no es un patógeno pasivo; es un maestro de la evasión inmune. Utiliza una combinación de defensa pasiva y sabotaje activo para sobrevivir a nuestro ataque innato.</p>
+                
+                <h3><i class="fas fa-shield-alt" style="color: #e74c3c;"></i>El Escudo Principal: La Cápsula Polisacárida</h3>
+                <p>La cápsula es su principal factor de virulencia y su primera línea de defensa. Interfiere de tres maneras clave:</p>
+                <ul>
+                    <li><strong>Bloqueo del Reconocimiento:</strong> Actúa como un <span class="highlight">manto de invisibilidad</span> que oculta los PAMPs de la pared celular (como el peptidoglicano). Esto impide que los receptores <span class="highlight">TLR2</span> de los macrófagos puedan "ver" a la bacteria, retrasando la respuesta inflamatoria.</li>
+                    <li><strong>Inhibición de la Fagocitosis:</strong> Su superficie "resbaladiza" y con carga negativa <span class="danger-highlight">repele físicamente a los fagocitos</span>, impidiendo que puedan engullirla directamente. Es una defensa antifagocítica altamente eficaz.</li>
+                    <li><strong>Mimetismo Molecular:</strong> Algunas cápsulas pueden reclutar el <span class="highlight">Factor H</span> de nuestro propio cuerpo. Al cubrirse con este regulador negativo, engaña al sistema del complemento para que la considere "propia", inactivando el C3b en su superficie.</li>
+                </ul>
+
+                <h3><i class="fas fa-bomb" style="color: #e74c3c;"></i>Armas de Sabotaje Activo</h3>
+                <p>Además de su escudo, la bacteria despliega un arsenal de proteínas para atacar activamente nuestras defensas:</p>
+                <ul>
+                    <li><strong>Proteasa de IgA1:</strong> Secreta una enzima que <span class="danger-highlight">corta y destruye los anticuerpos IgA1</span> en nuestras mucosas. Es como cortar los cables de comunicación en la primera línea de defensa.</li>
+                    <li><strong>Proteína PspA:</strong> Esta proteína de superficie interfiere directamente con la deposición de <span class="highlight">C3b</span>, la opsonina más importante del complemento. Al reducir la cantidad de C3b, <span class="danger-highlight">sabotea la opsonización</span> en su origen.</li>
+                    <li><strong>Proteína PspC:</strong> Actúa como un "secuestrador" molecular. Se une al <span class="highlight">Factor H</span> del complemento, como hace la cápsula, para inactivar el C3b y evitar la opsonización.</li>
+                </ul>
+                <p>En resumen, <em>S. pneumoniae</em> utiliza su cápsula para esconderse y repeler, y sus proteínas para desarmar activamente los componentes clave de nuestra respuesta inmune, como el C3b y la IgA.</p>
+            </div>
+        </section>
+        <!-- PREGUNTA 4 - SEMANA 10 -->
+        <section id="pregunta9" class="question-block">
+            <h2 class="question-title">Pregunta 4 (Semana 10)</h2>
+            <div class="question-text">
+                Describa cómo las variaciones antigénicas en la cápsula de S. pneumoniae pueden dificultar la protección vacunal. Relacione la fiebre, dolor y exudado purulento con la activación inmunológica en este tipo de infección.
+            </div>
+            <div class="script-content">
+                <p>Esta pregunta aborda la estrategia de evasión a largo plazo de la bacteria y las consecuencias directas y visibles de la batalla inmunológica que se libra en el paciente.</p>
+                
+                <h3><i class="fas fa-mask" style="color: #9b59b6;"></i>Variación Antigénica: El Desafío Vacunal</h3>
+                <p>La variación antigénica de la cápsula es la razón por la que el neumococo sigue siendo un desafío global, a pesar de tener vacunas eficaces. La dificultad se basa en tres conceptos clave:</p>
+                <ul>
+                    <li><strong>Múltiples "Disfraces" (Serotipos):</strong> No existe una única cápsula. Hay <span class="highlight">más de 100 serotipos</span> diferentes, cada uno con una estructura química única. Los anticuerpos generados contra un serotipo <span class="danger-highlight">no protegen</span> contra otro.</li>
+                    <li><strong>Vacunas de Cobertura Limitada:</strong> Las vacunas actuales (ej., PCV13, PCV20) son excelentes, pero solo incluyen los polisacáridos de los <span class="highlight">13 o 20 serotipos más comunes</span>. Ofrecen una protección específica, pero no universal.</li>
+                    <li><strong>Reemplazo de Serotipos:</strong> Este es el fenómeno más problemático. Cuando la vacunación masiva elimina los serotipos vacunales, se crea un <span class="highlight">nicho ecológico</span>. Serotipos antes raros, y no incluidos en la vacuna, aprovechan para proliferar y causar enfermedad. Es una <span class="danger-highlight">"carrera armamentista"</span> constante entre la ciencia y la evolución bacteriana.</li>
+                </ul>
+                <h3><i class="fas fa-fire-alt" style="color: #e67e22;"></i>Los Síntomas: Ecos de la Batalla Inmune</h3>
+                <p>La fiebre, el dolor y el pus no son causados directamente por la bacteria, sino que son las manifestaciones de la intensa respuesta inflamatoria del sistema inmune innato.</p>
+                
+                <div class="content-grid">
+                    <div class="column">
+                        <div class="info-card" style="border-left-color: #e67e22; animation-delay: 0.2s;">
+                            <p><strong>Fiebre:</strong> Los macrófagos liberan citoquinas sistémicas (<span class="highlight">IL-1, IL-6, TNF-α</span>). Estas viajan al hipotálamo en el cerebro y, a través de prostaglandinas, "suben el termostato" del cuerpo para crear un ambiente hostil para la bacteria.</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="info-card" style="border-left-color: #e67e22; animation-delay: 0.4s;">
+                            <p><strong>Dolor:</strong> Mediadores inflamatorios como las <span class="highlight">prostaglandinas y la bradiquinina</span> sensibilizan las terminaciones nerviosas locales. Además, la acumulación de pus en el oído medio aumenta la presión física sobre el tímpano, causando un dolor intenso.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="info-card" style="border-left-color: #e67e22; grid-column: 1 / -1; animation-delay: 0.6s;">
+                    <p><strong>Exudado Purulento (Pus):</strong> Es la evidencia visible de la batalla. Los macrófagos liberan la quimiocina <span class="highlight">CXCL8 (IL-8)</span>, que recluta masivamente a los <span class="highlight">neutrófilos</span>. El pus es la acumulación de estos neutrófilos muertos, bacterias destruidas y restos celulares.</p>
+                </div>
+            </div>
+        </section>
+        <!-- PREGUNTA 5 - SEMANA 10 -->
+        <section id="pregunta10" class="question-block">
+            <h2 class="question-title">Pregunta 5 (Semana 10)</h2>
+            <div class="question-text">
+                ¿Por qué el sistema inmune adaptativo es esencial para eliminar una infección recurrente como la otitis media bacteriana? ¿Qué elementos del sistema inmune pueden contribuir a la inflamación y daño tisular observado en la otitis media?
+            </div>
+            <div class="script-content">
+                <p>Finalmente, analizamos cómo nuestro cuerpo logra una protección duradera y por qué la propia batalla inmunológica puede dejar secuelas, como se observa en la perforación del tímpano de la paciente.</p>
+                
+                <div class="content-grid">
+                    <div class="column">
+                        <h3><i class="fas fa-user-shield" style="color: #2ecc71;"></i>Inmunidad Adaptativa: La Solución Definitiva</h3>
+                        <p>La inmunidad adaptativa es esencial para prevenir la recurrencia de la infección gracias a dos características únicas:</p>
+                        <ul>
+                            <li><strong>Anticuerpos de Alta Calidad:</strong> A través de la maduración de la afinidad y el cambio de isotipo, produce:
+                                <ul>
+                                    <li><span class="highlight">IgG de Alta Afinidad:</span> La opsonina más potente, que garantiza una eliminación bacteriana ultraeficiente.</li>
+                                    <li><span class="highlight">IgA Secretora:</span> Patrulla la orofaringe para <span class="highlight">prevenir la colonización inicial</span>, atacando a la bacteria en su punto de entrada.</li>
+                                </ul>
+                            </li>
+                            <li><strong>Memoria Inmunológica:</strong> La primera infección genera <span class="highlight">Linfocitos B y T de memoria</span>. Ante una segunda exposición, estos "veteranos" montan una respuesta secundaria tan <span class="highlight">rápida, fuerte y eficaz</span> que la bacteria es eliminada antes de causar síntomas. Esto es la inmunidad protectora.</li>
+                        </ul>
+                    </div>
+
+                    <div class="column">
+                        <h3><i class="fas fa-house-damage" style="color: #e74c3c;"></i>Inmunopatología: El Daño Colateral</h3>
+                        <p>La inflamación, aunque necesaria, es un arma de doble filo. En el espacio cerrado del oído medio, puede causar un daño significativo:</p>
+                        <ul>
+                            <li><strong>Neutrófilos:</strong> Son los principales causantes del daño. Al atacar, liberan indiscriminadamente:
+                                <ul>
+                                    <li><span class="danger-highlight">Especies Reactivas de Oxígeno (ROS):</span> Dañan las células epiteliales.</li>
+                                    <li><span class="danger-highlight">Enzimas Líticas (Elastasa):</span> Degradan el tejido conectivo, contribuyendo a la <span class="danger-highlight">perforación del tímpano</span>.</li>
+                                </ul>
+                            </li>
+                            <li><strong>Citoquinas (TNF-α, IL-1β):</strong> Liberadas por los macrófagos, aumentan la permeabilidad vascular, causando la <span class="danger-highlight">acumulación de líquido (efusión)</span> en el oído medio.</li>
+                            <li><strong>Complemento (C3a, C5a):</strong> Exacerban la inflamación y la fuga de líquido, contribuyendo a la presión y al dolor.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+
+</body>
+</html>
